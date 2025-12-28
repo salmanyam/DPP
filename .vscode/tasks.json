@@ -1,0 +1,11 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build-opt-and-DPP",
+            "type": "shell",
+            "command": "/usr/local/bin/cmake --build /media/hyb/DPP/dpp-llvm/build --config Debug --target opt ",
+            "problemMatcher": []
+        }//这样的话我似乎不是编译一次就够了，opt会自动编译和链接DPP   && /usr/local/bin/cmake --build /media/hyb/DPP/dpp-llvm/build --config Debug --target DPP
+    ]
+}

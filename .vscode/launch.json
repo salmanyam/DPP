@@ -1,0 +1,54 @@
+{
+    // 使用 IntelliSense 了解相关属性。 
+    // 悬停以查看现有属性的描述。
+    // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "(lldb)opt",
+            "type": "lldb",
+            "request": "launch",
+            "program": "/media/hyb/DPP/dpp-llvm/build/bin/opt",
+            //"args": ["-S", "-passes=print-dpp-global", "--dpp-rule=rule11","-dpp-rule10-wrapper-csv=/media/hyb/DPP/heap_alloc_free_functions_recursive_v5.csv","-dpp-trace-map-out=/media/hyb/DPP/dpp-data/example/trace.map ", "-o","/media/hyb/DPP/dpp-data/example/mftwminstru.ll",  "/media/hyb/DPP/dpp-data/example/mftwm.ll"],///home/hyb/Desktop/ardu/o-debug-m2r.bc
+            "args": ["-S","--stat=false","-dpp-rule11-debug-container=true", "-passes=print-dpp-global", "--dpp-rule=rule11","-dpp-rule10-wrapper-csv=/media/hyb/DPP/heap_alloc_free_functions_recursive_v5.csv", "-disable-output",  "/media/hyb/DPP/lua.ll"],
+            //"args": ["-S", "-passes=print-dpp-global", "--dpp-rule=rule11","-dpp-rule10-wrapper-csv=/media/hyb/DPP/heap_alloc_free_functions_recursive_v5.csv", "-disable-output",  "/media/hyb/DPP/dpp-data/linux_flaw_project/CVE-2017-12858/libzip-gO0.so.5.0.0.ll"],
+            //"args": ["-S", "-passes=dpp-global-rule13", "-dpp-rule10-wrapper-csv=/media/hyb/DPP/heap_alloc_free_functions_recursive_v5.csv", "-disable-output",  "/media/hyb/DPP/dpp-data/linux_flaw_project/CVE-2017-12858/libzip-gO0.so.5.0.0.ll"],
+            "showDisplayString": false,
+            "showMemoryReferences": false,
+            "expandGetters": false,
+            "skipFiles": ["*/libc*", "*/llvm*", "*/stdlib*"],
+            "initCommands": ["settings set target.language c++",
+                             //"br s -f llvm/lib/DPP/DPPRule11.cpp -l 1390 -c 'AllocInst && llvm::CallBase::classof(AllocInst) && ((const llvm::CallBase*)AllocInst)->getCalledFunction() && (((const llvm::CallBase*)AllocInst)->getCalledFunction()->getName() == \"_zip_read_string\" || ((const llvm::CallBase*)AllocInst)->getCalledFunction()->getName() == \"_zip_string_new\")'",
+                             ],
+            "logging": {
+            "engineLogging": false
+                },
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": false,
+            "terminal": "console",
+            //"preLaunchTask": "build-opt-and-DPP",
+            //"MIMode": "gdb",
+            //"miDebuggerPath": "/usr/bin/lldb-12"
+            /*
+            "setupCommands": [
+                {
+                    "description": "为 gdb 启用整齐打印",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                },
+                {
+                    "description": "将反汇编风格设置为 Intel",
+                    "text": "-gdb-set disassembly-flavor intel",
+                    "ignoreFailures": true
+                }
+            ]*/
+        }
+
+
+        
+        
+        
+
+    ]
+}

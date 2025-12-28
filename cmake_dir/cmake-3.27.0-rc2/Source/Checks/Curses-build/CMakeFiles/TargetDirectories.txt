@@ -1,0 +1,3 @@
+/home/sunny/my/DPP/cmake_dir/cmake-3.27.0-rc2/Source/Checks/Curses-build/CMakeFiles/CheckCurses.dir
+/home/sunny/my/DPP/cmake_dir/cmake-3.27.0-rc2/Source/Checks/Curses-build/CMakeFiles/edit_cache.dir
+/home/sunny/my/DPP/cmake_dir/cmake-3.27.0-rc2/Source/Checks/Curses-build/CMakeFiles/rebuild_cache.dir

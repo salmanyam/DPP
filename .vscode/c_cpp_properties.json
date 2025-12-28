@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "/media/hyb/DPP/dpp-llvm/**",
+                "/media/hyb/DPP/dpp-llvm/llvm/**",
+                "/media/hyb/DPP/SVF/**"
+            ],
+            "defines": [],
+            "compilerPath": "/usr/bin/clang",
+            "cStandard": "c17",
+            "cppStandard": "c++14",
+            "intelliSenseMode": "linux-clang-x64",
+            "compileCommands": [
+                "/media/hyb/DPP/dpp-llvm/build/compile_commands.json"
+            ]
+        }
+    ],
+    "version": 4
+}

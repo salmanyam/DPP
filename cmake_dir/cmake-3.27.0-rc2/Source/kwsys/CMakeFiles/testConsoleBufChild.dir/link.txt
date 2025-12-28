@@ -1,0 +1,1 @@
+/usr/bin/g++ -O3 -DNDEBUG -Wl,--dependency-file,CMakeFiles/testConsoleBufChild.dir/link.d CMakeFiles/testConsoleBufChild.dir/testConsoleBufChild.cxx.o -o testConsoleBufChild  libcmsys.a -ldl 

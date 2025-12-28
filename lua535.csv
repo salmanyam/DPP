@@ -1,0 +1,6 @@
+file,kind,function_name,function_start_line,function_end_line,called_alloc_or_free_functions,alloc_or_free_call_line_numbers
+lauxlib.c,alloc,luaL_getsubtable,951,962,luaL_getsubtable;new,951;959
+ldo.c,alloc,luaD_precall,413,471,luaD_precall;new,413;425;453;468
+llex.c,alloc,luaX_newstring,127,144,luaX_newstring;new,127;130
+loadlib.c,alloc,loadfunc,512,527,loadfunc;lookforfunc,512;521;526
+loadlib.c,alloc,lookforfunc,372,390,lookforfunc;new,372;387
